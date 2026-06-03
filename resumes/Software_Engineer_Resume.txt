@@ -1,0 +1,56 @@
+Sarah Johnson
+Software Engineer
+sarah.johnson@email.com | (555) 987-6543
+Portfolio: sarahjohnson.dev | GitHub: github.com/sarahjohnson
+
+PROFESSIONAL SUMMARY
+Full-Stack Software Engineer with 6+ years of experience designing and developing scalable web applications and microservices. Expertise in Java, Spring Boot, REST APIs, and cloud-native architectures. Passionate about clean code, design patterns, and agile development practices.
+
+TECHNICAL SKILLS
+Backend Languages: Java, Python, C++, Go, Kotlin
+Web Frameworks: Spring Boot, Spring MVC, Spring Security, Hibernate
+Frontend: React, Angular, Vue.js, HTML5, CSS3, JavaScript
+Databases: PostgreSQL, MySQL, MongoDB, Redis
+APIs: REST APIs, GraphQL, gRPC, WebSockets
+Cloud & DevOps: Docker, Kubernetes, CI/CD, Jenkins, GitHub Actions
+Cloud Platforms: AWS, Google Cloud Platform, Azure
+Message Queues: Apache Kafka, RabbitMQ
+Version Control: Git, GitHub, GitLab
+
+PROFESSIONAL EXPERIENCE
+Senior Software Engineer - Cloud Services Inc (2021 - Present)
+- Architected and developed microservices using Spring Boot reducing system latency by 40%
+- Designed REST APIs serving 10M+ requests daily with 99.9% uptime
+- Led team of 5 engineers in implementing cloud-native architecture on AWS
+- Implemented CI/CD pipelines reducing deployment time from 2 hours to 15 minutes
+- Mentored junior developers on design patterns and best practices
+
+Software Engineer - FinTech Solutions (2019 - 2021)
+- Developed core banking backend services using Java and Spring Boot
+- Built RESTful APIs for payment processing system
+- Implemented message-driven architecture using RabbitMQ
+- Optimized database queries improving transaction speed by 50%
+- Participated in code reviews and maintained high code quality standards
+
+Junior Developer - E-commerce Platform (2018 - 2019)
+- Developed features for customer-facing web application using React
+- Built backend APIs for product and inventory management
+- Collaborated with product team to implement new features
+- Fixed bugs and improved application performance
+
+EDUCATION
+Bachelor of Science in Computer Science - Tech University (2018)
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect
+- Oracle Certified Associate Java Programmer
+- Spring Professional Certification
+
+NOTABLE PROJECTS
+Payment Processing Platform: Architected scalable backend serving 50K+ transactions daily with zero data loss
+E-commerce Search Engine: Implemented full-text search with Elasticsearch improving search speed by 70%
+Real-time Analytics Dashboard: Built React frontend with WebSocket connections for live data updates
+Microservices Migration: Led refactoring of monolithic application into 12+ microservices
+
+LANGUAGES & TOOLS
+Git, Docker, Kubernetes, Postman, Jira, Confluence, IntelliJ IDEA, VS Code, Maven, Gradle

@@ -1,0 +1,58 @@
+Michael Chen
+Project Manager
+michael.chen@email.com | (555) 234-5678
+LinkedIn: linkedin.com/in/michaelchen
+
+PROFESSIONAL SUMMARY
+Results-driven Project Manager with 7+ years of experience leading cross-functional teams and delivering complex projects on time and within budget. Expertise in Agile methodologies, Scrum, and waterfall approaches. Strong stakeholder management and communication skills with proven ability to drive organizational change.
+
+PROFESSIONAL SKILLS
+Project Management: Agile, Scrum, Kanban, Waterfall
+Tools: JIRA, Confluence, Microsoft Project, Asana, Monday.com
+Methodologies: Scrum, SAFe, Lean Six Sigma
+Soft Skills: Leadership, Communication, Stakeholder Management, Conflict Resolution
+Documentation: Requirements Analysis, Process Mapping, User Stories, Project Plans
+Certifications: Scrum Master, Product Owner knowledge
+
+PROFESSIONAL EXPERIENCE
+Senior Project Manager - Technology Solutions (2020 - Present)
+- Managed portfolio of 5-8 concurrent projects with combined budget of $5M+
+- Led cross-functional teams of 10-15 members across product, engineering, and marketing
+- Implemented Agile framework reducing time-to-market by 30%
+- Conducted stakeholder management with C-level executives and external partners
+- Mentored junior PMs on project management best practices
+
+Project Manager - Software Development Company (2018 - 2020)
+- Managed 15+ software development projects from initiation to closure
+- Coordinated with development teams ensuring on-time and on-budget delivery
+- Conducted sprint planning, reviews, and retrospectives
+- Managed project budgets and resource allocation
+- Improved project success rate from 70% to 95%
+
+Scrum Master - Digital Agency (2016 - 2018)
+- Facilitated daily standups, sprint planning, and retrospectives
+- Removed impediments enabling team velocity improvements
+- Coached teams on Agile principles and continuous improvement
+- Implemented process improvements reducing cycle time by 25%
+
+Associate Project Manager - Consulting Firm (2015 - 2016)
+- Assisted senior PMs in project execution and tracking
+- Created project schedules and tracked progress against baselines
+- Managed stakeholder communications and status reporting
+- Supported multiple projects simultaneously
+
+EDUCATION
+Bachelor of Science in Business Management - State University (2015)
+
+CERTIFICATIONS
+- Certified ScrumMaster (CSM)
+- Certified Scrum Product Owner (CSPO)
+- Project Management Professional (PMP) - In Progress
+
+NOTABLE ACHIEVEMENTS
+Enterprise Software Implementation: Led implementation of ERP system for 500+ users across organization, on-time and within 5% of budget
+Agile Transformation: Championed company-wide Agile transformation increasing team productivity by 40%
+Cross-Company Merger: Managed integration of two development teams post-acquisition, ensuring continuity
+
+TOOLS & EXPERTISE
+JIRA, Confluence, Microsoft Project, Asana, Trello, Monday.com, Sprint Planning, Backlog Management, Risk Management

@@ -1,0 +1,91 @@
+# .gitignore for Resume Screening System
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+venv.bak/
+env.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+
+# Streamlit
+.streamlit/
+streamlit_config.toml
+
+# Data & Outputs
+outputs/*.csv
+outputs/*.json
+outputs/*.xlsx
+
+# Temporary Files
+temp/
+tmp/
+*.tmp
+*.log
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Coverage Reports
+.coverage
+htmlcov/
+
+# Testing
+.pytest_cache/
+.tox/
+
+# Environment variables
+.env
+.env.local
+
+# OS-specific
+Thumbs.db
+.DS_Store
+
+# Large files
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# Resumes (keep only sample data)
+# resumes/* (commented to keep sample resumes)
+
+# Job descriptions
+# job_descriptions/* (commented to keep sample job description)

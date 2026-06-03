@@ -1,0 +1,76 @@
+DATA SCIENTIST - JOB DESCRIPTION
+
+Position: Data Scientist
+Department: Analytics & AI
+Location: Remote / On-site
+
+POSITION OVERVIEW
+We are seeking an experienced Data Scientist to join our growing Analytics team. The ideal candidate will have strong expertise in machine learning, statistical analysis, and Python programming. You will work on developing predictive models, analyzing complex datasets, and delivering data-driven insights to support business decisions.
+
+KEY RESPONSIBILITIES
+- Develop and deploy machine learning models for various business use cases
+- Perform exploratory data analysis and statistical analysis on large datasets
+- Design, build, and maintain data pipelines and ETL processes
+- Collaborate with business stakeholders to define requirements and success metrics
+- Create data visualizations and present findings to executives
+- Optimize model performance and improve algorithmic efficiency
+- Stay updated with latest developments in machine learning and AI technologies
+- Mentor junior data scientists and analysts
+- Conduct A/B testing and hypothesis testing
+- Document code and maintain best practices
+
+REQUIRED QUALIFICATIONS
+- Bachelor's degree in Computer Science, Statistics, Mathematics, or related field (Master's preferred)
+- 3+ years of professional experience as a Data Scientist or Machine Learning Engineer
+- Strong proficiency in Python programming and SQL
+- Hands-on experience with machine learning frameworks (TensorFlow, PyTorch, scikit-learn)
+- Experience with statistical analysis and probability
+- Strong understanding of data manipulation and feature engineering
+- Experience with big data technologies (Apache Spark, Hadoop)
+- Proficiency in data visualization tools (Tableau, Matplotlib, Plotly)
+- Strong problem-solving and analytical skills
+- Experience with Linux/Unix environment
+
+PREFERRED QUALIFICATIONS
+- Master's degree in Data Science, Machine Learning, or Statistics
+- Experience with deep learning and neural networks
+- Knowledge of cloud platforms (AWS, Google Cloud, Azure)
+- Experience with time series analysis
+- Familiarity with NLP or computer vision
+- Experience with model deployment and MLOps
+- Publications or GitHub portfolio demonstrating expertise
+- Experience with version control (Git)
+- Knowledge of Docker and containerization
+
+TECHNICAL STACK
+- Languages: Python 3.7+, SQL, R (optional)
+- ML Libraries: scikit-learn, TensorFlow, PyTorch, XGBoost
+- Data Processing: Pandas, NumPy, Spark
+- Visualization: Tableau, Matplotlib, Plotly
+- Databases: PostgreSQL, MongoDB, NoSQL
+- Cloud: AWS preferred (S3, EC2, SageMaker)
+- Tools: Jupyter, Git, Docker, Kubernetes (plus)
+
+SOFT SKILLS
+- Excellent communication and presentation abilities
+- Strong collaboration and teamwork
+- Self-motivated and independent learner
+- Ability to work in fast-paced environment
+- Problem-solving mindset
+- Business acumen and domain knowledge
+- Attention to detail
+
+COMPENSATION & BENEFITS
+- Competitive salary based on experience
+- Comprehensive health insurance
+- 401(k) matching
+- Professional development opportunities
+- Flexible work arrangements
+- Stock options
+- Unlimited PTO
+
+APPLICATION REQUIREMENTS
+- Resume highlighting relevant experience
+- Portfolio or GitHub link showcasing projects
+- Cover letter explaining interest in role
+- References from previous employers/colleagues

@@ -1,0 +1,52 @@
+Emily Davis
+Data Analyst
+emily.davis@email.com | (555) 456-7890
+LinkedIn: linkedin.com/in/emilydavis
+
+PROFESSIONAL SUMMARY
+Analytical Data Analyst with 4 years of experience transforming complex datasets into actionable insights. Proficient in SQL, Python, Tableau, and Excel with strong foundation in business intelligence and statistical analysis. Proven ability to communicate data findings to non-technical stakeholders.
+
+TECHNICAL SKILLS
+Programming Languages: SQL, Python, R
+Data Visualization: Tableau, Power BI, Excel, Matplotlib, Seaborn
+Databases: PostgreSQL, MySQL, SQL Server
+Statistical Analysis: Hypothesis Testing, A/B Testing, Regression Analysis
+Business Intelligence: Tableau, Power BI, Looker
+Tools: Microsoft Excel (Advanced), Pandas, NumPy, Jupyter Notebooks
+Data Processing: ETL pipelines, Data Cleaning, Data Wrangling
+
+PROFESSIONAL EXPERIENCE
+Senior Data Analyst - Retail Corporation (2021 - Present)
+- Developed Tableau dashboards tracking KPIs for C-level executives
+- Performed SQL queries analyzing 50M+ customer transaction records
+- Conducted A/B testing improving conversion rates by 18%
+- Created Python scripts automating monthly reporting saving 30 hours/month
+- Identified data quality issues and led data governance initiatives
+
+Data Analyst - Marketing Analytics Firm (2019 - 2021)
+- Built Excel dashboards for campaign performance tracking
+- Performed statistical analysis on customer survey data
+- Created SQL reports for client deliverables
+- Analyzed marketing funnel data optimizing conversion at each stage
+
+Junior Analyst - Financial Services (2018 - 2019)
+- Extracted and analyzed financial data using SQL
+- Created pivot tables and charts for executive presentations
+- Assisted in data quality assurance and validation
+- Supported senior analysts in ad-hoc data requests
+
+EDUCATION
+Bachelor of Science in Business Administration with Analytics Focus - State University (2018)
+
+CERTIFICATIONS
+- Tableau Desktop Specialist
+- Google Analytics Certified Associate
+- SQL for Data Analysis (Coursera)
+
+KEY ACHIEVEMENTS
+Customer Segmentation Analysis: Created Python-based segmentation identifying 8 customer personas, enabling targeted marketing saving $500K
+Sales Dashboard: Built Tableau dashboard tracked by 200+ users daily providing real-time sales visibility
+Data Cleaning Project: Identified and corrected data anomalies improving analysis accuracy by 25%
+
+TOOLS & PLATFORMS
+Advanced Excel, Tableau, Power BI, SQL, Python, Pandas, R, Statistics, Jupyter

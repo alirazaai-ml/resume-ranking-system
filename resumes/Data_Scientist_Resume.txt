@@ -1,0 +1,54 @@
+John Smith
+Data Scientist
+john.smith@email.com | (555) 123-4567
+LinkedIn: linkedin.com/in/johnsmith
+
+PROFESSIONAL SUMMARY
+Experienced Data Scientist with 5+ years of expertise in machine learning, statistical analysis, and data engineering. Proficient in Python, SQL, and advanced analytics with proven track record of delivering data-driven solutions to complex business problems. Strong background in TensorFlow, scikit-learn, and big data technologies.
+
+TECHNICAL SKILLS
+Programming Languages: Python, R, SQL, Scala
+Machine Learning: TensorFlow, PyTorch, scikit-learn, XGBoost, Random Forest
+Data Analysis: Pandas, NumPy, SciPy, Matplotlib, Plotly
+Databases: PostgreSQL, MySQL, MongoDB, Cassandra
+Big Data: Apache Spark, Hadoop, Hive
+Cloud Platforms: AWS (S3, EC2, SageMaker), Google Cloud Platform, Azure
+Statistical Methods: Regression Analysis, Classification, Time Series Analysis, A/B Testing
+
+PROFESSIONAL EXPERIENCE
+Data Scientist - Tech Corp (2022 - Present)
+- Developed machine learning models for customer segmentation, improving marketing ROI by 35%
+- Implemented recommendation engine using collaborative filtering with 92% accuracy
+- Built Python-based ETL pipeline processing 500GB+ daily data
+- Conducted statistical analysis and hypothesis testing for product optimization
+- Collaborated with stakeholders to define KPIs and track business metrics
+
+Senior Data Analyst - Digital Solutions Ltd (2020 - 2022)
+- Performed exploratory data analysis on customer behavioral datasets
+- Created interactive dashboards using Tableau and Power BI
+- Designed and executed A/B testing frameworks
+- Mentored junior analysts on Python and SQL best practices
+- Developed predictive models using scikit-learn for churn prediction
+
+Data Engineer - Analytics Startup (2019 - 2020)
+- Designed and implemented data warehouse architecture using SQL
+- Built Apache Spark jobs for distributed data processing
+- Created automated reporting pipelines
+- Optimized database queries reducing runtime by 60%
+
+EDUCATION
+Master of Science in Data Science - State University (2019)
+Bachelor of Science in Statistics - State University (2017)
+
+CERTIFICATIONS
+- Google Cloud Professional Data Engineer
+- AWS Certified Machine Learning Specialist
+- Coursera Machine Learning by Andrew Ng (Certificate)
+
+PROJECTS
+Customer Churn Prediction Model: Developed random forest model predicting customer churn with 89% accuracy, saving company $2M annually
+Recommendation Engine: Built collaborative filtering system for e-commerce platform increasing average order value by 25%
+Real-time Analytics Platform: Architected data pipeline using Spark and Kafka processing 1M+ events per minute
+
+ADDITIONAL SKILLS
+Data Visualization, Business Intelligence, Statistical Modeling, Feature Engineering, Model Deployment, GitHub, Docker, Jupyter Notebooks
